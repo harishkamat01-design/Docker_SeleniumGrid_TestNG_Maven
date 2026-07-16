@@ -1,0 +1,101 @@
+{
+  "conversationId": "eafb1748-455d-4b73-acc4-88e217e8c5b4",
+  "title": "fix issue",
+  "requesterUsername": "harishkamat01-design",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "message": {
+        "text": "fix issue"
+      },
+      "currentDocument": {
+        "uri": "/dockerProject/src/test/java/docker/DockerWithChrome.java"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "e431d63c-62dc-4fe9-a2e8-ca4d9846c1c1",
+      "role": "user",
+      "timestamp": "2026-07-15T07:33:12.115236100Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "Oops, the model is not supported. Please try again.",
+              "code": 400
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "Claude Haiku 4.5",
+        "billingMultiplier": 1.0
+      },
+      "turnId": "16a7ade1-6133-49c4-a363-124863906c62",
+      "role": "copilot",
+      "timestamp": "2026-07-15T07:33:14.645111900Z"
+    },
+    {
+      "message": {
+        "text": "fix"
+      },
+      "currentDocument": {
+        "uri": "/dockerProject/src/test/java/docker/DockerWithChrome.java"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Ask",
+      "needToolCallConfirmation": true,
+      "turnId": "6a2db457-b040-46e2-9d40-bc90e9cb9d80",
+      "role": "user",
+      "timestamp": "2026-07-15T07:33:30.607613900Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "Oops, the model is not supported. Please try again.",
+              "code": 400
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "Claude Haiku 4.5",
+        "billingMultiplier": 1.0
+      },
+      "turnId": "611e0737-ab3e-412d-9ca2-2f810ce1a1e4",
+      "role": "copilot",
+      "timestamp": "2026-07-15T07:33:30.631185500Z"
+    }
+  ],
+  "creationDate": "2026-07-15T07:33:12.059203800Z",
+  "lastMessageDate": "2026-07-15T07:33:34.073943Z"
+}

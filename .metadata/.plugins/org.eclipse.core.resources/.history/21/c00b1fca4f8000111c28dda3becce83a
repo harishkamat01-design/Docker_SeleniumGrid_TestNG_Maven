@@ -1,0 +1,29 @@
+package docker;
+
+import java.io.IOException;
+
+import org.testng.annotations.Test;
+
+public class Start_DockerGrid 
+
+{
+	
+	@SuppressWarnings("deprecation")
+	@Test(priority = 1)
+	void startDockerGrid() throws IOException, InterruptedException
+	{
+		Runtime.getRuntime().exec("cmd /c start start_dockergrid.bat");
+		Thread.sleep(15000);
+	}
+
+	@Test(priority = 2)
+	void stopDockerGrid() throws IOException, InterruptedException
+	{
+		Runtime.getRuntime().exec("cmd /c  start stop_dockergrid.bat");
+		Thread.sleep(5000);
+		
+		Runtime.getRuntime().exec("taskkill /f /im cmd.exe");   // all the command prompts will be closed
+	
+	}
+
+}
