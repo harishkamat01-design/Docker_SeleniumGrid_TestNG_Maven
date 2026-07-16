@@ -1,0 +1,98 @@
+0:12:17 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+0:12:17 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+0:12:17 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+0:12:17 Widget Closed: BrowserWidget
+0:12:17 Microsoft.UnloadController.TabStripEmpty
+0:12:17 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:12:17 Microsoft.Shutdown.OnWindowClosing
+0:12:17 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+0:12:17 Microsoft.Browser_Removed
+0:12:21 Memory Pressure: Moderate
+0:12:31 Memory Pressure: Moderate
+0:12:33 Microsoft.NewBrowser_Popup
+0:12:33 Microsoft.BrowserList.AddBrowser
+0:12:33 Browser6 Insert active Tab6 at 0
+0:12:33 Tab6 StartNav24 #auto_toplevel
+0:12:33 Tab6 StartNav25 #typed
+0:12:33 Tab6 FinishNav24
+0:12:33 Tab6 PageLoad
+0:12:33 Tab6 FinishNav25
+0:12:33 Tab6 PageLoad
+0:12:36 Tab6 StartNav26 #typed
+0:12:36 Tab6 FinishNav26
+0:12:36 Tab6 PageLoad
+0:12:37 Tab6 StartNav27 #typed
+0:12:37 Tab6 FinishNav27
+0:12:37 Tab6 PageLoad
+0:12:38 Tab6 StartNav28 #typed
+0:12:38 Tab6 FinishNav28
+0:12:38 Tab6 PageLoad
+0:12:40 Tab6 StartNav29 #typed
+0:12:40 Tab6 FinishNav29
+0:12:40 Tab6 PageLoad
+0:12:41 Tab6 StartNav30 #typed
+0:12:41 Memory Pressure: Moderate
+0:12:41 Tab6 FinishNav30
+0:12:41 Tab6 PageLoad
+0:12:51 Memory Pressure: Moderate
+0:13:01 Memory Pressure: Moderate
+0:13:02 Tab6 StartNav31 #typed
+0:13:02 Tab6 FinishNav31
+0:13:02 Tab6 PageLoad
+0:13:11 Memory Pressure: None
+0:13:20 Tab4 StartNav32 #typed
+0:13:20 Tab4 FinishNav32
+0:13:20 Tab4 PageLoad
+0:13:31 Tab6 StartNav33 #typed
+0:13:31 Tab6 FinishNav33
+0:13:31 Tab6 PageLoad
+0:13:34 Tab6 StartNav34 #typed
+0:13:34 Tab6 FinishNav34
+0:13:34 Tab6 PageLoad
+0:13:36 Memory Pressure: Moderate
+0:13:46 Memory Pressure: Moderate
+0:13:51 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:13:51 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
+0:13:51 Microsoft.Shutdown.OnWindowClosing
+0:13:51 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:13:51 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:13:51 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+0:13:51 Microsoft.Shutdown.TabStripModel.CloseTabs
+0:13:51 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+0:13:51 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+0:13:51 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+0:13:51 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+0:13:51 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+0:13:51 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+0:13:51 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+0:13:51 Tab4 RenderProcessGone
+0:13:51 Microsoft.UnloadController.ClearUnloadState
+0:13:51 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+0:13:51 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+0:13:51 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+0:13:51 Browser4 Close Tab4 at 0
+0:13:51 Microsoft.UnloadController.ClearUnloadState
+0:13:51 Tab4 WebContentsDestroyed
+0:13:51 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:13:51 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:13:51 Microsoft.Shutdown.OnWindowClosing
+0:13:51 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:13:51 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:13:51 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+0:13:51 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+0:13:51 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+0:13:51 Widget Closed: BrowserWidget
+0:13:51 Microsoft.UnloadController.TabStripEmpty
+0:13:51 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:13:51 Microsoft.Shutdown.OnWindowClosing
+0:13:51 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+0:13:51 Microsoft.Browser_Removed
+0:13:56 Memory Pressure: Moderate
+0:14:06 Memory Pressure: Moderate
+0:14:16 Memory Pressure: Moderate
+0:14:26 Memory Pressure: Moderate
+0:14:36 Memory Pressure: Moderate
+0:14:46 Memory Pressure: Moderate
+0:14:56 Memory Pressure: Moderate
+0:15:06 Memory Pressure: Moderate
+0:15:11 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp

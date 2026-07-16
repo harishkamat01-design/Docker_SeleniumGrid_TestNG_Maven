@@ -1,0 +1,47 @@
+package docker;
+
+import java.net.MalformedURLException;
+import java.net.URL;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+import org.openqa.selenium.firefox.FirefoxOptions;
+import org.openqa.selenium.remote.RemoteWebDriver;
+import org.testng.annotations.AfterMethod;
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.Test;
+
+public class DockerWithFirefox {
+
+    private WebDriver driver;
+
+    
+    public void setUp() throws MalformedURLException {
+        // Configure ChromeOptions
+        FirefoxOptions foptions = new FirefoxOptions();
+
+        // Connect to Selenium Grid running in Docker
+        URL url = new URL("http://localhost:4444/wd/hub");
+
+        driver = new RemoteWebDriver(url, foptions);
+    }
+
+    @Test
+    public void testGoogleTitle() {
+        // Example test: open Google and verify title
+        driver.get("https://www.google.com");
+        String title = driver.getTitle();
+        System.out.println("Page Title: " + title);
+
+        // Simple assertion
+        assert title.contains("Google") : "Title does not contain 'Google'";
+    }
+
+  
+    public void tearDown() {
+        if (driver != null) {
+            driver.quit();
+        }
+    }
+}
+

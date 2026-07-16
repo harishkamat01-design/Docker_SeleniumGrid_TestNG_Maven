@@ -1,0 +1,21 @@
+package docker;
+
+import org.testng.annotations.Test;
+
+public class Start_DockerGrid 
+
+{
+	
+	@Test(priority = 1)
+	void startDockerGrid()
+	{
+		
+	}
+
+	@Test(priority = 2)
+	void stopDockerGrid()
+	{
+		
+	}
+
+}

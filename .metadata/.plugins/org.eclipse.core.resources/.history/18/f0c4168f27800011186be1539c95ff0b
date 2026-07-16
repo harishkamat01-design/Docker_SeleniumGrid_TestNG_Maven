@@ -1,0 +1,37 @@
+package docker;
+
+import java.net.MalformedURLException;
+import java.net.URL;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+import org.openqa.selenium.remote.RemoteWebDriver;
+
+public class DockerWithChrome {
+
+    public static void main(String[] args) {
+        try {
+            // Use ChromeOptions instead of deprecated DesiredCapabilities
+            ChromeOptions options = new ChromeOptions();
+
+            // Connect to Selenium Grid running in Docker
+            URL url = new URL("http://localhost:4444/wd/hub");
+
+            WebDriver driver = new RemoteWebDriver(url, options);
+
+            // Example test: open Google and print title
+            driver.get("https://www.google.com");
+            System.out.println("Page Title: " + driver.getTitle());
+
+            driver.quit();
+
+        } 
+        
+        catch (MalformedURLException e)
+        
+       {
+            e.printStackTrace();
+        }
+    }
+}
+
