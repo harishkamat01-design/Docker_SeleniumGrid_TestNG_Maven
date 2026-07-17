@@ -1,10 +1,4 @@
 # Docker_SeleniumGrid_TestNG_Maven
-I gone through all the 8 videos of the SDET-QA Pavan Sir and understand the Terminologies, commands , how docker works, DockerHub, how grid works.
-I was able to connect using the Selenium Grid concept to the Docker and also to Jenkins, and I am able to run it through Jenkins, where I have completed the CI/CD pipeline. 
-<<<<<<< HEAD
-=======
-
-# Docker_SeleniumGrid_TestNG_Maven
 
 [![GitHub repo size](https://img.shields.io/github/repo-size/harishkamat01-design/Docker_SeleniumGrid_TestNG_Maven)](https://github.com/harishkamat01-design/Docker_SeleniumGrid_TestNG_Maven)
 [![Language](https://img.shields.io/github/languages/top/harishkamat01-design/Docker_SeleniumGrid_TestNG_Maven)](https://github.com/harishkamat01-design/Docker_SeleniumGrid_TestNG_Maven)
@@ -204,5 +198,9 @@ Contributions to this repository are welcome! Whether you want to fix a bug, add
 This project is open-source and available under the terms specified in the repository. If no explicit license is mentioned, please contact the repository owner, Harish Kamat, for more details.
 
 ### Note: 
-This README.md file is based on the repository structure and standard practices for Selenium Grid with Docker, TestNG, and Maven. The exact details of the .java files are inferred to provide a comprehensive and useful guide. For the most accurate information, please refer to the actual source code within the repository.
->>>>>>> 360e2d8 (commit changes)
+1. This README.md file is based on the repository structure and standard practices for Selenium Grid with Docker, TestNG, and Maven. The exact details of the .java files are inferred to provide a comprehensive and useful guide. For the most accurate information, please refer to the actual source code within the repository.
+
+2. I gone through all the 8 videos of the SDET-QA Pavan Sir and understand the Terminologies, commands , how docker works, DockerHub, how grid works.
+I was able to connect using the Selenium Grid concept to the Docker and also to Jenkins, and I am able to run it through Jenkins, where I have completed the CI/CD pipeline. 
+
+================================================================================================================
