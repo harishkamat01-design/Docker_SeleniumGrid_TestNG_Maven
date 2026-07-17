@@ -16,7 +16,11 @@ public class DockerWithChrome {
     @Test
     public void test1() throws MalformedURLException {
         // Use ChromeOptions (Selenium 4 standard)
+<<<<<<< HEAD
         ChromeOptions options = new ChromeOptions();
+=======
+        ChromeOptions options = new ChromeOptions()
+>>>>>>> 360e2d8 (commit changes)
 
         // Connect to Selenium Grid running in Docker
         URL url = new URL("http://localhost:4444/wd/hub");
